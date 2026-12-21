@@ -18,7 +18,7 @@
     "name": "Flame Comics",
     "id": 917305441,
     "baseUrl": "https://flamecomics.xyz",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "sourceCodeUrl": "https://raw.githubusercontent.com/Gehrman-Sparrow42/mangareader-extensions/main/javascript/manga/src/en/flamecomics.js"
   },
   {
@@ -40,7 +40,7 @@
     "name": "Vortex Scans",
     "id": 917305442,
     "baseUrl": "https://vortexscans.org",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "sourceCodeUrl": "https://raw.githubusercontent.com/Gehrman-Sparrow42/mangareader-extensions/main/javascript/manga/src/en/vtheme.js"
   },
   {
@@ -62,7 +62,7 @@
     "name": "Hive Toons",
     "id": 917305447,
     "baseUrl": "https://hivetoons.org",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "sourceCodeUrl": "https://raw.githubusercontent.com/Gehrman-Sparrow42/mangareader-extensions/main/javascript/manga/src/en/vtheme.js"
   },
   {
@@ -84,7 +84,7 @@
     "name": "Rolia Scan",
     "id": 917305443,
     "baseUrl": "https://roliascan.com",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "sourceCodeUrl": "https://raw.githubusercontent.com/Gehrman-Sparrow42/mangareader-extensions/main/javascript/manga/src/en/roliascan.js"
   },
   {
@@ -106,7 +106,7 @@
     "name": "Lagoon Scans",
     "id": 917305444,
     "baseUrl": "https://lagoonscans.net",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "sourceCodeUrl": "https://raw.githubusercontent.com/Gehrman-Sparrow42/mangareader-extensions/main/javascript/manga/src/en/mangathemesia.js"
   },
   {
@@ -128,7 +128,7 @@
     "name": "Mgeko",
     "id": 917305445,
     "baseUrl": "https://www.mgeko.cc",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "sourceCodeUrl": "https://raw.githubusercontent.com/Gehrman-Sparrow42/mangareader-extensions/main/javascript/manga/src/en/mgeko.js"
   },
   {
@@ -150,7 +150,7 @@
     "name": "MangaKatana",
     "id": 917305446,
     "baseUrl": "https://mangakatana.com",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "sourceCodeUrl": "https://raw.githubusercontent.com/Gehrman-Sparrow42/mangareader-extensions/main/javascript/manga/src/en/mangakatana.js"
   },
   {
@@ -173,6 +173,6 @@
     "id": 917305448,
     "baseUrl": "https://manhuaplus.com",
     "sourceCodeUrl": "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/dart/manga/multisrc/madara/madara.dart",
-    "version": "0.1.4"
+    "version": "0.1.5"
   }
 ]
