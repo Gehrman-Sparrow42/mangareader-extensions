@@ -17,7 +17,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-REPO_BASE = "https://raw.githubusercontent.com/OWNER/mangareader-extensions/main"
+REPO_BASE = "https://raw.githubusercontent.com/Gehrman-Sparrow42/mangareader-extensions/main"
 
 DEFAULTS = {
     "lang": "en",

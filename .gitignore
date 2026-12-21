@@ -1,4 +1,2 @@
 node_modules/
 __pycache__/
-# Built by build_index.py for whichever host serves the repo.
-index.json

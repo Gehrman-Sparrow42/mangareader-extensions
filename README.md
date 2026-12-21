@@ -17,7 +17,21 @@ The app reads them from an `index.json` built from `sources.json`.
 Several entries share one file (a site platform); each entry's `baseUrl`
 and `apiUrl` say which site it reads.
 
-## Build and serve
+## Install
+
+In the app: Settings > Browse > Manga extensions repo > Add, with
+
+```
+https://raw.githubusercontent.com/Gehrman-Sparrow42/mangareader-extensions/main/index.json
+```
+
+## Change a source
+
+Edit the file, bump its `version` (in `sources.json` and the file) so
+installed copies update, run `python build_index.py`, and commit the
+rebuilt `index.json` with it.
+
+To try a change on a phone before pushing, serve the folder locally:
 
 ```sh
 python build_index.py --base http://127.0.0.1:8765
@@ -25,11 +39,8 @@ python -m http.server 8765 --bind 127.0.0.1
 adb reverse tcp:8765 tcp:8765
 ```
 
-Then in the app: Settings > Browse > Manga extensions repo > Add, with
-`http://127.0.0.1:8765/index.json`. Installed sources keep working after the
-server stops. For a hosted copy, build with `--base` set to its raw URL.
-Bump a source's `version` (in `sources.json` and the file) so installed
-copies update.
+and add `http://127.0.0.1:8765/index.json` as a repo. Rebuild without
+`--base` before committing.
 
 ## Test
 
