@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Flame Comics", "id": 917305441, "baseUrl": "https://flamecomics.xyz",
+    "file": "javascript/manga/src/en/flamecomics.js", "version": "0.1.0"
+  },
+  {
+    "name": "Vortex Scans", "id": 917305442, "baseUrl": "https://vortexscans.org",
+    "apiUrl": "https://api.vortexscans.org", "typeSource": "vtheme",
+    "file": "javascript/manga/src/en/vtheme.js", "version": "0.1.0"
+  },
+  {
+    "name": "Hive Toons", "id": 917305447, "baseUrl": "https://hivetoons.org",
+    "apiUrl": "https://api.hivetoons.org", "typeSource": "vtheme",
+    "file": "javascript/manga/src/en/vtheme.js", "version": "0.1.0",
+    "notes": "Formerly Void Scans (void-scans.com redirects here)."
+  },
+  {
+    "name": "Rolia Scan", "id": 917305443, "baseUrl": "https://roliascan.com",
+    "file": "javascript/manga/src/en/roliascan.js", "version": "0.1.0"
+  },
+  {
+    "name": "Lagoon Scans", "id": 917305444, "baseUrl": "https://lagoonscans.net",
+    "typeSource": "mangareader",
+    "file": "javascript/manga/src/en/mangathemesia.js", "version": "0.1.0"
+  },
+  {
+    "name": "Mgeko", "id": 917305445, "baseUrl": "https://www.mgeko.cc",
+    "file": "javascript/manga/src/en/mgeko.js", "version": "0.1.0"
+  },
+  {
+    "name": "MangaKatana", "id": 917305446, "baseUrl": "https://mangakatana.com",
+    "file": "javascript/manga/src/en/mangakatana.js", "version": "0.1.1"
+  },
+  {
+    "name": "ManhuaPlus", "id": 917305448, "baseUrl": "https://manhuaplus.com",
+    "typeSource": "madara", "dateFormat": "MMMM d, yyyy", "dateFormatLocale": "en_us",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/dart/manga/multisrc/madara/madara.dart",
+    "sourceCodeLanguage": 0, "version": "0.1.4",
+    "notes": "Uses the upstream Madara template."
+  }
+]
